@@ -8,18 +8,17 @@ petit projet java pour apprendre :
 - le polymorphisme et les comparateurs (`MediaComparateur`, `LivreComparateur`)
 
 ## structure du projet
+**src/**
 
-src/
-├── Main.java
-├── Media.java
-├── Livre.java
-├── CD.java
-├── Membre.java
-├── Bibliotheque.java
-├── Utilitaires.java
-├── MediaComparateur.java
-└── LivreComparateur.java
-
+Main.java
+Media.java
+Livre.java
+CD.java
+Membre.java
+Bibliotheque.java
+Utilitaires.java
+MediaComparateur.java
+LivreComparateur.java
 
 ## comment exécuter
 ouvrir le projet dans intellij idea
