@@ -1,0 +1,11 @@
+# fichiers intellij
+.idea/
+out/
+*.iml
+
+# fichiers système
+.DS_Store
+Thumbs.db
+
+# fichiers de build
+*.class
